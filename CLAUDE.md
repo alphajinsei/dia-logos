@@ -111,7 +111,9 @@ HTML を入れられないので、そこだけ `**` を除去した平文を渡
 - `src/pages/index.astro` / `posts/[...slug].astro` / `tags/[tag].astro` / `rss.xml.js`
 - `src/layouts/Base.astro`, `src/styles/global.css`
 - `.claude/skills/kijika/SKILL.md` — 記事化ルールの正本
-- `scripts/split-export.mjs` — 過去ログ一括分割スクリプト
+- `scripts/inventory.mjs` — 棚卸し。前回以降の会話を候補の一覧にする
+- `scripts/extract-turns.mjs` — 元ログから記事の本文（発言の枠）を作り、記事を元ログと照合する
+- `scripts/split-export.mjs` — 過去ログ一括分割スクリプト（初期の棚卸しで使用。いまは上の2つで足りる）
 - `scripts/fix-bold.mjs` — 日本語で効かなくなる太字を機械的に直す（下記「日本語と太字」）
 
 ### ローカル
